@@ -1,0 +1,41 @@
+{
+  "name": "emr-timestamp-forensic",
+  "version": "1.0.0",
+  "description": "病历时间戳取证工具 - 提取电子病历文档的多维度时间戳元数据，检测逻辑矛盾模式，建立'时间戳诚信指数'",
+  "type": "module",
+  "main": "dist/index.js",
+  "bin": {
+    "emr-forensic": "dist/bin.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "ts-node --esm src/index.ts",
+    "generate-samples": "ts-node --esm data/generate-sample.ts",
+    "help": "node dist/index.js --help"
+  },
+  "keywords": [
+    "emr",
+    "timestamp",
+    "forensic",
+    "medical-records",
+    "integrity",
+    "healthcare"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "chalk": "^5.3.0",
+    "commander": "^12.1.0",
+    "fs-extra": "^11.2.0"
+  },
+  "devDependencies": {
+    "@types/fs-extra": "^11.0.4",
+    "@types/node": "^20.14.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.4.5"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

@@ -1,0 +1,45 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+build/
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Logs and temp files
+logs/
+*.log
+*.tmp
+*.temp
+*.cache
+
+# Runtime data
+data/samples/*.json
+data/samples/*.xml
+data/samples/*.csv
+reports/
+
+# Python (if any)
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+*.egg-info/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Project specific
+score.json
+*.tgz
